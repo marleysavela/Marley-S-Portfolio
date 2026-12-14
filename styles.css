@@ -1470,3 +1470,12 @@ html[data-theme="dark"] #hero .recruiter-link-primary {
     transition: none;
   }
 }
+
+/* Improve selected project filter contrast */
+.filter-btn.active,
+.filter-btn.active:hover,
+.filter-btn.active:focus-visible {
+  background-color: #82465a;
+  border-color: #82465a;
+  color: #ffffff;
+}
