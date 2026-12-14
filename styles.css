@@ -1507,3 +1507,71 @@ html[data-theme="dark"] #hero .recruiter-link-primary {
   padding: clamp(1.5rem, 4vw, 2.75rem);
   margin-top: 2rem;
 }
+
+
+/* ==========================================
+   REMOVE UNNECESSARY DECORATIVE BORDERS
+   ========================================== */
+
+/* Main page sections */
+header,
+footer,
+section {
+  border: none;
+  border-top: none;
+  border-bottom: none;
+}
+
+/* Project cards */
+#projects article,
+#projects article.rfp-feature,
+.rfp-feature,
+.experience-card {
+  border: none;
+  border-top: none;
+  border-bottom: none;
+}
+
+/* Project content dividers */
+#projects article > p:last-child,
+article > p:last-child,
+.rfp-note {
+  border: none;
+  border-top: none;
+}
+
+/* TEKsystems statistics and gallery */
+.rfp-stats > div,
+.rfp-gallery figure {
+  border: none;
+}
+
+/* Leadership section */
+.leadership-card,
+.leadership-card:last-child {
+  border: none;
+  border-top: none;
+}
+
+/* Academic achievements and sidebar */
+.academic-highlight,
+aside {
+  border: none;
+  border-left: none;
+}
+
+/* Decorative labels and tags */
+.about-strengths span,
+.leadership-tags span,
+.rfp-skills span {
+  border: none;
+}
+
+/* Other decorative content */
+dl,
+details,
+figure {
+  border: none;
+  border-top: none;
+  border-bottom: none;
+}
