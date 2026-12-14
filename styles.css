@@ -1479,3 +1479,31 @@ html[data-theme="dark"] #hero .recruiter-link-primary {
   border-color: #82465a;
   color: #ffffff;
 }
+
+
+/* ======================================
+   CLEAN PROJECT CARD DESIGN
+   ====================================== */
+
+/* Remove borders around project cards */
+#projects article {
+  border: none;
+  border-radius: 0;
+}
+
+/* Remove decorative top borders */
+#projects article::before,
+#projects article::after {
+  border: none;
+}
+
+/* Remove horizontal divider inside cards */
+#projects article > p:last-child {
+  border-top: none;
+}
+
+/* Keep spacing between project sections */
+#projects article {
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  margin-top: 2rem;
+}
